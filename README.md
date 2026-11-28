@@ -2,20 +2,16 @@
 
 ## About the Internship
 
-This repository contains the projects completed as part of the **Machine Learning & Data Science Internship at Datheon**.
+This repository contains three machine learning and data science projects completed as part of the **Datheon Machine Learning & Data Science Internship**.
 
-The internship focuses on developing practical skills in Python programming, data preprocessing, exploratory data analysis, machine learning algorithms, model training, and evaluation.
-
-Through these projects, I gained hands-on experience in solving real-world problems using machine learning techniques.
-
----
+The objective of these projects is to gain practical experience in Python programming, data preprocessing, exploratory data analysis, machine learning model development, and performance evaluation.
 
 ## Projects Completed
 
 ### 1. Iris Flower Classification
 
 **Objective:**  
-Build a machine learning classification model to identify the species of an iris flower based on its measurements.
+Build a machine learning classification model to predict the species of an iris flower using its physical measurements.
 
 **Dataset Features:**
 - Sepal Length
@@ -23,7 +19,10 @@ Build a machine learning classification model to identify the species of an iris
 - Petal Length
 - Petal Width
 
-**Target:** Iris Species (Setosa, Versicolor, Virginica)
+**Target Classes:**
+- Setosa
+- Versicolor
+- Virginica
 
 **Technologies Used:**
 - Python
@@ -33,20 +32,18 @@ Build a machine learning classification model to identify the species of an iris
 - Seaborn
 - Scikit-learn
 
-**Approach:**
+**Key Steps:**
 - Dataset loading and exploration
 - Data preprocessing
-- Exploratory Data Analysis
-- Model training
-- Model evaluation
-- Flower species prediction
-
----
+- Feature scaling
+- Train-test splitting
+- Classification model training
+- Model evaluation and visualization
 
 ### 2. House Price Prediction
 
 **Objective:**  
-Develop a machine learning regression model to predict house prices based on relevant housing features.
+Develop a machine learning regression model to predict house prices based on available housing features.
 
 **Technologies Used:**
 - Python
@@ -56,16 +53,14 @@ Develop a machine learning regression model to predict house prices based on rel
 - Seaborn
 - Scikit-learn
 
-**Approach:**
+**Key Steps:**
 - Dataset loading and inspection
 - Data cleaning and preprocessing
 - Handling missing values
 - Exploratory Data Analysis
 - Feature preparation
 - Regression model training
-- Model evaluation using regression metrics
-
----
+- Model performance evaluation
 
 ### 3. NLP Sentiment Classification
 
@@ -87,7 +82,7 @@ Develop a Natural Language Processing model to classify customer reviews into po
 - Multinomial Naive Bayes
 - Logistic Regression
 
-**Approach:**
+**Key Steps:**
 - Text preprocessing and cleaning
 - Tokenization
 - Stopword removal
@@ -95,14 +90,12 @@ Develop a Natural Language Processing model to classify customer reviews into po
 - Model training
 - Model evaluation
 - Confusion matrix and classification report
-- Interactive sentiment prediction for new reviews
+- Interactive sentiment prediction
 
 **Best Model:** Logistic Regression  
 **Test Accuracy:** 87%
 
-*Note: This implementation performs binary sentiment classification (Positive and Negative).*
-
----
+*Note: This implementation supports binary sentiment classification (Positive and Negative).*
 
 ## Technologies & Tools
 
@@ -116,61 +109,38 @@ Develop a Natural Language Processing model to classify customer reviews into po
 | Natural Language Processing | NLTK, TF-IDF |
 | Version Control | GitHub |
 
----
-
 ## Repository Structure
 
 ```text
 Datheon_Machine_Learning_and_Data_Science_Internship/
 │
 ├── README.md
-│
-├── Iris-Flower-Classification/
-│   └── Iris_Classification.ipynb
-│
-├── House-Price-Regression/
-│   └── House_Price_Regression.ipynb
-│
-└── NLP-Sentiment-Classification/
-    └── NLP_Sentiment_Classification.ipynb
+├── House Prediction.ipynb.ipynb
+├── Multi Class.ipynb.ipynb
+└── NLP.ipynb.ipynb
 ```
-
-*The folder and notebook names above are illustrative. Your actual GitHub filenames may differ.*
-
----
 
 ## Key Learnings
 
-Through these projects, I gained practical experience in:
-
 - Python programming for data science.
 - Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Classification and regression techniques.
+- Exploratory Data Analysis.
+- Classification and regression algorithms.
 - Natural Language Processing.
-- TF-IDF text feature extraction.
-- Machine learning model training and evaluation.
-- Performance analysis using evaluation metrics.
-- Making predictions using trained models.
-
----
+- TF-IDF feature extraction.
+- Machine learning model evaluation.
+- Data visualization and performance analysis.
 
 ## Internship Details
 
 **Organization:** Datheon  
 **Program:** Machine Learning & Data Science Internship  
 **Duration:** 4 Weeks  
-**Status:** Projects Completed
-
----
+**Status:** In Progress – Project Submission
 
 ## Acknowledgement
 
-I sincerely thank **Datheon** for providing this opportunity to gain practical experience in Machine Learning and Data Science.
-
-This internship helped me strengthen my technical knowledge and develop hands-on project experience.
-
----
+I sincerely thank Datheon for providing this opportunity to gain practical knowledge and hands-on experience in Machine Learning and Data Science.
 
 ## Author
 
@@ -178,3 +148,5 @@ This internship helped me strengthen my technical knowledge and develop hands-on
 B.E. – Artificial Intelligence and Machine Learning
 
 **GitHub:** [aishwarya-sudo1905](https://github.com/aishwarya-sudo1905)
+
+**LinkedIn:** [aish-ml-engineer](https://www.linkedin.com/in/aish-ml-engineer)
