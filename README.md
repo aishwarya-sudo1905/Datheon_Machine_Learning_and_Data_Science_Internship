@@ -11,7 +11,7 @@ The objective of these projects is to gain practical experience in Python progra
 ### 1. Iris Flower Classification
 
 **Objective:**  
-Build a machine learning classification model to predict the species of an iris flower using its physical measurements.
+Build machine learning classification models to predict the species of an iris flower using its physical measurements.
 
 **Dataset Features:**
 - Sepal Length
@@ -32,13 +32,24 @@ Build a machine learning classification model to predict the species of an iris 
 - Seaborn
 - Scikit-learn
 
+**Algorithms Used:**
+- Logistic Regression
+- Decision Tree Classifier
+
 **Key Steps:**
 - Dataset loading and exploration
 - Data preprocessing
-- Feature scaling
-- Train-test splitting
+- StandardScaler for feature scaling
+- 80/20 train-test splitting
 - Classification model training
-- Model evaluation and visualization
+- Accuracy, Precision, Recall and F1-score evaluation
+- Confusion matrix heatmaps
+- Decision Tree visualization
+- Decision boundary visualization
+
+**Model Results:**
+- Logistic Regression Accuracy: 93.33%
+- Decision Tree Accuracy: 93.33%
 
 ### 2. House Price Prediction
 
@@ -115,9 +126,9 @@ Develop a Natural Language Processing model to classify customer reviews into po
 Datheon_Machine_Learning_and_Data_Science_Internship/
 │
 ├── README.md
-├── House Prediction.ipynb.ipynb
-├── Multi Class.ipynb.ipynb
-└── NLP.ipynb.ipynb
+├── House Prediction.ipynb
+├── Multi Class Benchmark.ipynb
+└── NLP.ipynb
 ```
 
 ## Key Learnings
